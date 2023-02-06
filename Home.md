@@ -1,5 +1,10 @@
 <img src="https://drive.google.com/uc?export=view&id=168dvrr7ayxbvsgF7wYkEer4YHEl3rp25" />
 
+
+# Quick Start
+Take a look at this [script](https://github.com/UoA-CARES/cares_reinforcement_learning/blob/main/examples/script.py). It demonstrates how to make us of this package, applying it to the *inverted pendulum* open ai gym environment
+
+
 # Networks
 **Everything** in the `networks` sub-package have the same interface. Although not implemented in this way, the idea is depicted below:
 
